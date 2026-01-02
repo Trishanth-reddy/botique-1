@@ -1,7 +1,7 @@
 import React, { useLayoutEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
-import Products from './pages/Products';
+import Products from './pages/products';
 import ProductDetail from './pages/ProductDetail';
 import Silk from './assets/Silk'; 
 import StaggeredMenu from './assets/StaggeredMenu'; 
